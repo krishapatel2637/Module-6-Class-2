@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        class Student {
+            constructor(name, year, gender) {
+                this.name = name;
+                this.year = year;
+                this.gender = gender;
+            }
+            age() {
+                let date = new Date();
+                return date.getFullYear() - this.year;
+            }
+        }
+        var S1 = new Student("Krisha", 2007, "Female");
+        document.write("My name is " + S1.name + ", age is " + S1.age() + " and my gender is " + S1.gender);
+        document.write("<br>");
+        var S2 = new Student("XYZ", 2000, "Male");
+        document.write("My name is " + S2.name + ", age is " + S2.age() + " and my gender is " + S2.gender);
+    </script>
+
+</body>
+</html>
